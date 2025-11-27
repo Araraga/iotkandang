@@ -1,0 +1,55 @@
+name: smartiot
+description: Aplikasi monitoring IoT untuk smart kandang.
+
+# Mencegah publish tidak sengaja ke pub.dev
+publish_to: 'none'
+
+# Versi aplikasi
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Sesuaikan dengan versi SDK Anda
+
+#
+# --- INI ADALAH BAGIAN YANG HARUS DITAMBAHKAN ---
+#
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 1. State Management
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.5
+
+  # 2. Network & Storage
+  http: ^1.5.0
+  shared_preferences: ^2.2.3
+
+  # 3. UI & Chart
+  fl_chart: ^0.68.0
+
+  # Icon default Cupertino
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Package untuk build runner dan analisis
+  flutter_lints: ^3.0.0
+
+# Pengaturan Flutter
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/icon.png"
+  # Jika Anda ingin menambahkan font kustom:
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
